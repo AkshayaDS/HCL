@@ -1,0 +1,47 @@
+[
+  {
+    "maintenance_order_id": "MO-E5FA8D",
+    "notification_id": "MN-4D3F87",
+    "case_id": "CASE-1002",
+    "equipment_id": "EQ-3310",
+    "component": "fuselage",
+    "defect": "extensive damage",
+    "severity": "HIGH",
+    "issue": "The image appears to show a severely damaged airplane, likely after a crash, with extensive structural damage to the fuselage and wings.",
+    "priority": "URGENT",
+    "status": "UNDER_REPAIR",
+    "assigned_to": "Maintenance Crew A",
+    "created_at": "2026-04-17T00:50:22",
+    "updated_at": "2026-04-17T00:50:22"
+  },
+  {
+    "maintenance_order_id": "MO-4B3CDD",
+    "notification_id": "MN-4340E8",
+    "case_id": "CASE-1005",
+    "equipment_id": "EQ-3310",
+    "component": "airframe",
+    "defect": "severe burn damage",
+    "severity": "HIGH",
+    "issue": "The image shows a white airplane with significant burn damage along the fuselage and wings, indicating a severe incident. The damage suggests a high severity level.",
+    "priority": "URGENT",
+    "status": "UNDER_REPAIR",
+    "assigned_to": "Maintenance Crew A",
+    "created_at": "2026-04-17T20:29:31",
+    "updated_at": "2026-04-17T20:29:31"
+  },
+  {
+    "maintenance_order_id": "MO-9D4EAE",
+    "notification_id": "MN-4E2EA9",
+    "case_id": "CASE-1009",
+    "equipment_id": "EQ-2201",
+    "component": "fuselage",
+    "defect": "severe burn damage",
+    "severity": "HIGH",
+    "issue": "The image appears to show a severely damaged aircraft fuselage section, likely resulting from a high-energy event such as a crash or fire.",
+    "priority": "URGENT",
+    "status": "UNDER_REPAIR",
+    "assigned_to": "Maintenance Crew A",
+    "created_at": "2026-04-17T22:24:56",
+    "updated_at": "2026-04-17T22:24:56"
+  }
+]

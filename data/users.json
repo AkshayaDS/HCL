@@ -1,0 +1,42 @@
+[
+  {
+    "username": "abcd",
+    "name": "abcd",
+    "email": "abcd@gmail.com",
+    "role": "operator",
+    "salt": "0c1bd036bde8c4a10447ca516f22dbc1",
+    "password_hash": "b25d6bf6ea5e273d0fad82bba49f4fd81fe76ece14cc3dd2fb45a2449f40c173",
+    "created_at": "2026-04-17T19:19:37",
+    "last_login": "2026-04-17T20:05:47"
+  },
+  {
+    "username": "abcde",
+    "name": "abcde",
+    "email": "abcd@gmail.com",
+    "role": "supervisor",
+    "salt": "011b823d3aaa51a775515c7bf20f8086",
+    "password_hash": "775b8c8b9b2e69dd64a038569657aa79fda6846f89646efd9db0aeaa4d6e53c0",
+    "created_at": "2026-04-17T19:22:20",
+    "last_login": "2026-04-17T20:23:43"
+  },
+  {
+    "username": "roy",
+    "name": "akshaya",
+    "email": "aksh88@gmail.com",
+    "role": "operator",
+    "salt": "68399dd38a0ec3f1f1d6b20e2c9e7084",
+    "password_hash": "ab087f8e5b7404e146731533c4937e68ed37147d75ff27fe424a1481e4c31beb",
+    "created_at": "2026-04-17T22:18:14",
+    "last_login": null
+  },
+  {
+    "username": "riya",
+    "name": "aksh",
+    "email": "you@gmail.com",
+    "role": "supervisor",
+    "salt": "a5a07cde60d323778171a3c2769ddd5b",
+    "password_hash": "649ad3202e22e32f953a3f35f2d52b7f64c45794ab4ffb9107f75fa690771fe5",
+    "created_at": "2026-04-17T22:19:04",
+    "last_login": null
+  }
+]
